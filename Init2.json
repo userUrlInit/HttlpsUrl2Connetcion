@@ -1,9 +1,9 @@
 {
-  "showDialog": false,
-  "latestVersionCode": 2,
-  "latestVersionName": "1.1",
-  "title": "NIKU MODS UPDATE AVAILABLE",
-  "message": "Get the newest features and improvements.",
+  "showDialog": true,
+  "latestVersionCode": 3,
+  "latestVersionName": "1.2",
+  "title": "DOWNLOAD NEW APK",
+  "message": "This Apk Ban Issue So Kindly Download New.",
   "UpdateButtonText": "DOWNLOAD",
   "UpdateButtonUrl": "https://t.me/+jo9jCvSWe3JmMWY9"
 }
